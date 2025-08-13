@@ -1,0 +1,20 @@
+utilización de terminal:
+
+pwd = muestra en qué carpeta te encuentras
+ls = muestra una lista de los archivos y directorios contenidos
+cd = nos permite movernos entre directorios
+mkdir = crea una carpeta, seguido del comando va el nombre de la carpeta creada
+touch = crea un arvhivo, seguido del comando va el nombre del archivo creado
+
+como usar git dentro de la terminal de VSC
+uso del git
+
+git log que hace
+git log = revisar todos los commits de ujn poryecto
+
+generando la clave SSH / ¿para qué sirve?
+
+git push: enviar los cambios realizados al destino en que se encuentre el repositorio.
+git commit: permite generar o guardar los cambios efectuados y además incorporar una breve descripción de dichos cambios.
+git init: inicializa los servicios de git por lo que habilita el control de versiones en un directorio.
+

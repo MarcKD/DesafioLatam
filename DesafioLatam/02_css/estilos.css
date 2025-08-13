@@ -1,0 +1,36 @@
+/*comentarios*/
+/*en CSS, se codea en cascada*/
+
+/*Colores dentro de CSS*/
+/*https://www.w3.org/TR/css-color-3/*/
+
+
+/*reset CSS*/
+* {
+    margin: 0;
+    border: 0;
+    padding: 0;
+}
+
+h1 {
+    color: brown;
+}
+
+h1#titulo-2do {
+    color: grey;
+}
+
+h1.titulo-3ro {
+    color: green;
+}
+
+.border-box {
+    /* border: Define un borde sólido de 2 píxeles de grosor y color negro alrededor del elemento. */
+    border: 2px solid black;
+    /* padding: Agrega un espacio interno de 10 píxeles entre el contenido del elemento y su borde. */
+    padding: 10px;
+    /* margin:Establece un espacio externo de 20 píxeles entre el borde del elemento y los elementos adyacentes. */
+    margin: 20px;
+    /* background-color: Asigna un color de fondo azul claro al elemento. */
+    background-color: lightblue;
+}
